@@ -1,0 +1,36 @@
+dependencies:
+  display:
+    component_hash: c1aea7d6c22ebbfbccf7277cbc42b6efc40a3ed4266068ea639978627faa116d
+    dependencies: []
+    source:
+      git: https://github.com/WisawaK/Display-component.git
+      path: .
+      type: git
+    version: b4692c1d3b79d8805294b327137814af5fd6cd0b
+  idf:
+    source:
+      type: idf
+    version: 6.0.0
+  led:
+    component_hash: 295ee245f3c64e5e918c63d5e93c8f4697508d43ce3fa4a70fed283f96867a22
+    dependencies: []
+    source:
+      git: https://github.com/Petchkung/Component-LED.git
+      path: .
+      type: git
+    version: 191abda9baf02db9c2ec8599f2b65a67a034cf19
+  sensor:
+    component_hash: 23f209c04d40ff8542ab043dea2188f742adcd733bb6d38635710ab93b15b680
+    dependencies: []
+    source:
+      git: https://github.com/sarasinee2005/sensor.git
+      path: .
+      type: git
+    version: 7caba5896ab2509610b2126e6c5d509263c1c9c9
+direct_dependencies:
+- display
+- led
+- sensor
+manifest_hash: 747a50d86e0e3aeeed1561aab3f23024d8a39641f5c6b63e646b66923a20d7c2
+target: esp32
+version: 2.0.0

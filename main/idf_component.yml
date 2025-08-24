@@ -1,0 +1,8 @@
+dependencies:
+  led:
+    git: https://github.com/Petchkung/Component-LED.git
+  display:
+    git: https://github.com/WisawaK/Display-component.git
+  sensor:
+    git: https://github.com/sarasinee2005/sensor.git
+  
